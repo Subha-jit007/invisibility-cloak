@@ -1,0 +1,4 @@
+# Python 3.9 - 3.13 (a cp313 wheel for mediapipe 0.10.x exists).
+# mediapipe pulls in a compatible opencv-contrib-python and numpy automatically,
+# so those two are optional pins here.
+mediapipe>=0.10.30
